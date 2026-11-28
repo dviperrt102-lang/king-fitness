@@ -4,6 +4,7 @@ import { createPageUrl } from '@/utils';
 import { Button } from '@/components/ui/button';
 import { Dumbbell, ShieldCheck, Heart, Crown, Flame } from 'lucide-react';
 import BrotherhoodSignupModal from '@/components/BrotherhoodSignupModal';
+import InviteBrotherButton from '@/components/InviteBrotherButton';
 import BookFeatureSection from '@/components/home/BookFeatureSection';
 
 const PillarCard = ({ icon: Icon, title, description }) => (
@@ -42,7 +43,7 @@ export default function HomePage() {
           <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed">
             Empowering men to build spiritual foundations, physical strength, and unwavering leadership in their homes and communities.
           </p>
-          <div className="mt-8 flex justify-center gap-4">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Button
               size="lg"
               onClick={() => setSignupOpen(true)}
@@ -50,6 +51,7 @@ export default function HomePage() {
             >
               Join the Brotherhood
             </Button>
+            <InviteBrotherButton />
           </div>
         </div>
       </section>

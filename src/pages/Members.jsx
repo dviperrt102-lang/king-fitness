@@ -4,6 +4,7 @@ import { useAuth } from "@/lib/AuthContext";
 import DocumentLibrary from "@/components/members/DocumentLibrary";
 import BrothersDirectory from "@/components/members/BrothersDirectory";
 import CompleteProfileCard from "@/components/members/CompleteProfileCard";
+import InviteBrotherButton from "@/components/InviteBrotherButton";
 
 export default function Members() {
   const { user } = useAuth();
@@ -51,6 +52,10 @@ export default function Members() {
             </div>
           )}
           <DocumentLibrary docs={docs} loading={loading} />
+
+          <div className="mt-10">
+            <InviteBrotherButton className="w-full sm:w-auto" />
+          </div>
         </div>
       </section>
 
